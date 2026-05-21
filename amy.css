@@ -1,0 +1,109 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    text-decoration: none;
+}
+.cont{
+    padding-top: 16%;
+    font-family:sans-serif;
+    text-align: center;
+    
+}
+@keyframes move{
+        
+       
+    0%{
+        left: 0%;
+        background-color: black;
+    }
+    25%{
+        left: 350px;
+        rotate: 40deg;
+    }
+    50%{
+        background-color: black;
+
+    }
+    
+    75%{
+        left: 700px;
+        
+    }
+    100%{
+        left: 700px;
+         background-color: white;
+        
+    }
+    
+}
+.btn{
+    padding-right: 100%;
+    padding-top: 15px;
+    
+ 
+}
+button{
+    animation: move 4s;
+    position: relative;
+    padding: 6px 30px;
+    border-radius: 20px;
+    background-color:  transparent;
+    border: 4px solid black;
+    animation-fill-mode: forwards;
+    
+}
+a{
+    color: black;
+  
+}
+@media (max-width:950px){
+    .cont{
+        width: 90%;
+       margin: auto;
+       position: relative;
+    }
+     @keyframes move{
+
+         0%{
+        left: 0%;
+        background-color: black;
+    }
+    25%{
+        rotate: 30deg;
+    }
+    50%{
+        left: 130px;
+
+    }
+    
+    75%{
+        
+        background-color: black;
+    }
+    95%{     
+            
+    }
+
+        100%{
+
+            left: 230px;
+         background-color: white;
+
+        }
+    }
+   
+    .btn{
+        left: -120px;
+        position: absolute;
+        padding-top: 50px;
+      
+    }
+    button{
+        animation: move 1.8s;
+        animation-fill-mode: forwards;
+    }
+
+    h3{
+        padding-left: 30px;
+    }
+}
